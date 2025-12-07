@@ -4,13 +4,10 @@
 
 This project is a technical assessment implementation that recreates core functionalities of VectorShift's main application. The focus was on building a node-based workflow builder with features like node abstraction, dynamic styling, and backend integration for pipeline validation. The implementation showcases modern web development practices and attention to user experience.
 
-**Frontend:** [Live Site URL](https://vectorshift-task.vercel.app/)
 
-**Code Repo:** [Repository URL](https://github.com/RutamBhagat/vectorshift_task)
+**Code Repo:** [Repository URL](https://github.com/warrior442/vector)
 
-## Demo Video
 
-[Watch the Walkthrough](https://youtu.be/vURcGmZQdWk)
 
 ## Key Features
 
@@ -29,7 +26,6 @@ This project is a technical assessment implementation that recreates core functi
   - Tailwind CSS for utility-first styling
   - shadcn/ui for component library
 - **Backend**: FastAPI for Python backend services
-- **Type Safety**: TypeScript for enhanced development
 - **State Management**: React Context API
 - **Deployment**: Vercel for frontend hosting
 
@@ -66,9 +62,8 @@ Follow these steps to run the project locally.
 
 1. **Clone and Install**
 ```bash
-git clone https://github.com/RutamBhagat/vectorshift_task
+git clone https://github.com/warrior442/vector.git
 cd frontend
-cp .env.example .env
 npm install
 ```
 
